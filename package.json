@@ -33,7 +33,7 @@
     "@microsoft/api-extractor": "^7.59.4",
     "@rsbuild/core": "^2.2.14",
     "@rstest/coverage-istanbul": "^0.12.4",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.12",
     "cli-table3": "^0.6.5",
     "package-manager-detector": "^1.9.0",
     "rsbuild-plugin-publint": "^1.0.0",
